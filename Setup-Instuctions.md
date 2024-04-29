@@ -1,6 +1,6 @@
 - Extract the RomFS of the game. This can be done on emulators by right-clicking the game and selecting Extract Data -> RomFS. On Switch, there are a couple homebrew apps you can use, such as DBI or nxdumptool. Put this somewhere safe on your PC where you will not lose it!
 
-- Download the randomizer PC app here https://github.com/Owen-Splat/LAS-Randomizer/releases/latest and launch it
+- Launch the randomizer PC app. The latest stable release can be found here: https://github.com/Owen-Splat/LAS-Randomizer/releases/latest
 
 - For the RomFS Path, click the Browse button and navigate to where you put the extracted RomFS from earlier
 
