@@ -1,6 +1,6 @@
 - Extract the RomFS of the game. Put this somewhere safe on your PC where you will not lose it!
   - Emulator: Right-click the game and select Extract Data -> RomFS
-  - Switch: Dump keys by injecting Lockpick_RCM.bin just as you would with Hekate. Afterwards, use DBI or nxdumptool
+  - Switch: Dump keys by injecting Lockpick_RCM.bin just as you would with Hekate. Afterwards, use DBI or nxdumptool-rewrite
 
 - Launch the randomizer PC app. The latest stable release can be found here: https://github.com/Owen-Splat/LAS-Randomizer/releases/latest
 
