@@ -1,6 +1,6 @@
 - Extract the RomFS of the game. Put this somewhere safe on your PC where you will not lose it!
   - Emulator: Right-click the game and select Extract Data -> RomFS
-  - Switch: Dump keys by injecting [Lockpick_RCM.bin](https://github.com/Decscots/Lockpick_RCM/releases/tag/v1.9.12) just as you would with Hekate while in recovery mode. Follow the on-screen instructions to dump keys from sysnand. Afterwards, use [nxdumptool](https://github.com/DarkMatterCore/nxdumptool/releases/tag/rewrite-prerelease):
+  - Switch: Dump keys by injecting Lockpick_RCM.bin just as you would with Hekate while in recovery mode. Follow the on-screen instructions to dump keys from sysnand. Afterwards, use [nxdumptool](https://github.com/DarkMatterCore/nxdumptool/releases/tag/rewrite-prerelease):
     - Download ```nxdt_rw_poc.nro``` and put it in the /switch folder on your SD card
     - Launch nxdumptool from the switch homebrew menu
     - user titles menu -> The Legend of Zelda: Link's Awakening
